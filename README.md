@@ -38,7 +38,7 @@ The output keeps the key actions and the 72-hour return rule, but drops the GI p
 The notebook runs on Kaggle (GPU recommended).
 
 1. Accept the MedGemma terms on Hugging Face.
-2. Store a Hugging Face token as a Kaggle Secret (Add-ons → Secrets) named `HF_TOKEN`, and log in with it. Never paste the token into the notebook.
+2. Store a Hugging Face token as a Kaggle Secret (Add-ons → Secrets) named `HF_TOKEN` (which was deleted to prevent anyone accessing), and log in with it. Never paste the token into the notebook.
 3. Run `medgemma-usage-of-hai-def-models.ipynb` top to bottom.
 
 Main libraries: `transformers`, `huggingface_hub`, `accelerate`, `torch`.
